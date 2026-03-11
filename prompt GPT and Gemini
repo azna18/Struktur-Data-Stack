@@ -1,0 +1,7 @@
+"bantu aku membuat program (java & python) untuk mengevaluasi sebuah aritmatika dengan menggunakan struktur data Stack dengan ketentuan :
+a. Input merupakan sebuah ekspresi aritmatika (infix)
+b. Output meliputi: - postfix expression
+                    - step by step perhitungan berdasarkan proses push-pop stack
+                    - hasil akhir perhitungan"
+
+pada program ini menggunakan stack array, dan disesuaikan dengan tutorial di GeeksForGeeks
